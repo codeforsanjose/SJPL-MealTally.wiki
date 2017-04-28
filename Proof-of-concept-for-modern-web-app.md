@@ -1,3 +1,10 @@
+# Features
+- Download a PDF report of meal tallies in specified date range (almost solves [#3](https://github.com/codeforsanjose/SJPL-MealTally/issues/3))
+- Loads libraries dynamically from mongodb collection `libraries` [#4](https://github.com/codeforsanjose/SJPL-MealTally/issues/4)
+- Quick and dirty updates to web design via Ionic 3 [#6](https://github.com/codeforsanjose/SJPL-MealTally/issues/6)
+- Screenshots viewable in [this Google Drive folder](https://drive.google.com/drive/u/0/folders/0Bz6NDNcMZEg6cUUyZ2twS3ZVQ2c)
+- To view a prototype deployed on heroku, see codeforsanjose's slack channel `#treemap`.
+
 # API Endpoints
 
 | Endpoint | Method | Description |
@@ -6,9 +13,6 @@
 | /api/meals/:start/:end | GET | Retrieve a report of all meal tally entries in date range [start, end] (e.g. `/api/meals/2017-04-23/2017-04-29`). See report schema for more info. |
 | /api/meals | POST | Create a new meal tally entry |
 | /api/log | POST | Create a new log entry (i.e. food, refrigerator, etc.) |
-
-# About
-To view a prototype deployed on heroku, see codeforsanjose's slack channel `#treemap`.
 
 # MongoDB Collections
 - **libraries**: collection of Library documents
