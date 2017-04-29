@@ -14,7 +14,7 @@ There are three visual columns in these screenshots. The columns represent the t
 This screenshot shows the initial views loaded on each page.
 ![](images/home-log-report.png)
 
-The home page scrolls down to reveal the remaining meal categories, a signature input, and buttons to reset all the tallies. The log page presents the options available when selecting for the user's current library. The totals are displayed when the user clicks "GET MEALS" and an input for the pdf file name and a "SAVE PDF" button available as well.
+The home page scrolls down to reveal the remaining meal categories, a signature input, and buttons to reset all the tallies. The log page presents the options available when selecting for the user's current library. The totals are displayed when the user clicks "GET MEALS" and an input for the pdf file name and a "SAVE PDF" button are made available as well.
 ![](images/home-library-report.png)
 
 Confirmation windows appear when the "ADD MEAL", "ADD LOG", and "SAVE PDF" buttons succeed in their respective functionalities. The report page prompts the user on a pc with an option to open or save the generated pdf. The pdf document is automatically downloaded on mobile devices (note: only confirmed on android).
