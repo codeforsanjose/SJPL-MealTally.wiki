@@ -2,8 +2,26 @@
 - Download a PDF report of meal tallies in specified date range (almost solves [#3](https://github.com/codeforsanjose/SJPL-MealTally/issues/3))
 - Loads libraries dynamically from mongodb collection `libraries` [#4](https://github.com/codeforsanjose/SJPL-MealTally/issues/4)
 - Quick and dirty updates to web design via Ionic 3 [#6](https://github.com/codeforsanjose/SJPL-MealTally/issues/6)
-- Screenshots viewable in [this Google Drive folder](https://drive.google.com/drive/u/0/folders/0Bz6NDNcMZEg6cUUyZ2twS3ZVQ2c)
 - To view a prototype deployed on heroku, see codeforsanjose's slack channel `#treemap`.
+
+# Screenshots
+
+There are three visual columns in these screenshots. The columns represent the three main pages. From left to right, the pages are:
+  1. Home - a tab with a form to input and to submit meal tallies
+  2. Log - a tab with a form to input maintenance logs (i.e. food, fridge, etc.)
+  3. Report - a tab that reports totals across meal categories and saves pdf
+
+This screenshot shows the initial views loaded on each page.
+![](images/home-log-report.png)
+
+The meals page scrolls down to reveal the remaining meal categories, a signature input, and buttons to reset all the tallies. The log page presents the options available when selecting for the user's current library.
+![](images/home-library-report.png)
+
+Confirmation windows appear when the "ADD MEAL", "ADD LOG", and "SAVE PDF" buttons succeed in their respective functionalities. The report page prompts the user on a pc with an option to open or save the generated pdf. The pdf document is automatically downloaded on mobile devices (only confirmed on android).
+![](images/meal-log-pdf.png)
+
+The generated pdfs are rudimentary, I'll admit, so feel free to share some feedback. I'm convinced this software solution can accomplish great things for the San José Public Library and all those people who will receive these free meals!
+![](images/pdf-report.png)
 
 # API Endpoints
 
