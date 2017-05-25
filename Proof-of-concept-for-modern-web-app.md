@@ -48,6 +48,7 @@ The generated pdfs are rudimentary, I'll admit, so feel free to share some feedb
   - *phone_number* - string of library's landline telephone
   - *longitude* - string of library's longitude coordinate
   - *latitude* - string of library's latitude coordinate
+  - *isActive* - boolean set to true if library is active with meal program
 - **Meal**:
   - *_id* - unique document id; created automatically by mongodb
   - *date* - string of submission time in ISO-8601 format
