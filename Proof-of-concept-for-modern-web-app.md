@@ -28,7 +28,7 @@ The generated pdfs are rudimentary, I'll admit, so feel free to share some feedb
 | Endpoint | Method | Description |
 |-|-|-|
 | /api/libraries | GET | Retrieve all library documents |
-| /api/meals/:start/:end | GET | Retrieve a report of all meal tally entries in date range [start, end] (e.g. `/api/meals/2017-04-23/2017-04-29`). See report schema for more info. |
+| /api/meals/:start/:end | GET | Retrieves reports of each meal type for each active library in date range [start, end] (e.g. `/api/meals/2017-04-23/2017-04-29`). See report schema for more info. |
 | /api/meals | POST | Create a new meal tally entry |
 | /api/log | POST | Create a new log entry (i.e. food, refrigerator, etc.) |
 
@@ -52,7 +52,7 @@ The generated pdfs are rudimentary, I'll admit, so feel free to share some feedb
 - **Meal**:
   - *_id* - unique document id; created automatically by mongodb
   - *date* - string of submission time in ISO-8601 format
-  - *library_id* - string of Library document id from where a meal tally was submitted
+  - *library* - string of Library name
   - *mealType* - string of meal type (e.g. Breakfast, Lunch)
   - *numReceivedMeals* - number of meals received from vendor
   - *numLeftoverMeals* - number of leftover meals used
@@ -76,7 +76,9 @@ The generated pdfs are rudimentary, I'll admit, so feel free to share some feedb
 NOTE: Reports are not in the database yet, but this schema has that potential to be stored in say a `reports` collection once we pin down SJPL's requirements for the PDF layout.
 
 - **Report**:
-  - *_id* - unique document id; created automatically by mongodb
+  - *_id* - json object used for mongo $group call
+    - library: string of library name
+    - mealType: string of meal type
   - *totalReceived* - number of total meals received by vendor
   - *totalLeftover* - number of total leftover meals used
   - *totalStaff* - number of total meals served to staff
