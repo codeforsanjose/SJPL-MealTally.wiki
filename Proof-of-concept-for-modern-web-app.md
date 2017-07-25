@@ -4,6 +4,20 @@
 - Quick and dirty updates to web design via Ionic 3 [#6](https://github.com/codeforsanjose/SJPL-MealTally/issues/6)
 - To view a prototype deployed on heroku, see codeforsanjose's slack channel `#treemap`.
 
+# Meal Tally Tutorial
+
+1. Select library and meal type; input number of meals received that day and meals leftover from previous meal session.
+
+    ![](images/step-1.gif)
+
+2. Tally the meals quickly for the hungry herd!
+
+    ![](images/step-2.gif)
+
+3. Input a unique signature and submit.
+
+    ![](images/step-3.gif)
+
 # Screenshots
 
 There are three visual columns in these screenshots. The columns represent the three main pages. From left to right, the pages are:
